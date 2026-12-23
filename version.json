@@ -1,12 +1,12 @@
 ﻿{
-    "versionCode":  53,
-    "versionName":  "1.0.52",
-    "tagName":  "v1.0.52",
-    "releaseTitle":  "AdSkip Pro v1.0.52 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
-    "releaseNotes":  "* Static \u0026 Video Ad Fixes: Letterbox border-aware skip detection, bottom-corner close detection, and mute-speaker exclusion\n* Service \u0026 State Recovery: Auto-restores interrupted RUNNING sessions after OS process respawns so the HUD stays in sync\n* Unlock Page Protection: Hard Back-press shield and improved Pocket FM chrome/unlock-sheet classification prevent accidental closures\n* No Unwanted Auto-Start: Removed automatic Pocket FM launching on agent activation or launcher focus\n* Speed \u0026 Pattern Cache: Faster scan cadence and tightened signature matching in VisualPatternCache",
+    "versionCode":  54,
+    "versionName":  "1.0.53",
+    "tagName":  "v1.0.53",
+    "releaseTitle":  "AdSkip Pro v1.0.53 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
+    "releaseNotes":  "* Google Gemini / AI Mode Escape Fix: Removed com.google.android.googlequicksearchbox from launcher exclusion and added Gemini (com.google.android.apps.bard) + Google App to ad redirect Back-recovery\n* Fewer Misclick Redirects: Tightened letterbox corner margins and deferred unverified heuristic corner glyphs on active ads\n* Stricter Ad Verification: verifyAdDismissed no longer treats null transition frames or unchanged vision-only screens as successful skips\n* Pattern Cache Guard: Rejects degenerate near-white/near-black letterbox signatures (e.g. 0xFFFFFFFF) from cross-matching unrelated ads",
     "apkDownloadUrl":  "https://raw.githubusercontent.com/TusharTyagi-63/AdSkipper-App/main/AdSkipper-latest.apk",
     "apkFileName":  "AdSkipper-latest.apk",
-    "apkSizeBytes":  47969898,
-    "sha256":  "6EE49B0913C11583E7D5C73025FF13E9FDC9C1C71256526FF5F24E0910CA5BF3",
-    "publishedAt":  "2026-12-10T05:12:02Z"
+    "apkSizeBytes":  47969899,
+    "sha256":  "2DA5402CBA3C5C9CA1C7406CE88B4327E0D24C6FDBCB5AB34E7457128572F5F9",
+    "publishedAt":  "2026-12-23T06:17:26Z"
 }
