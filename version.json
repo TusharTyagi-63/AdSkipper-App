@@ -1,12 +1,12 @@
 ﻿{
-    "versionCode":  54,
-    "versionName":  "1.0.53",
-    "tagName":  "v1.0.53",
-    "releaseTitle":  "AdSkip Pro v1.0.53 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
-    "releaseNotes":  "* Google Gemini / AI Mode Escape Fix: Removed com.google.android.googlequicksearchbox from launcher exclusion and added Gemini (com.google.android.apps.bard) + Google App to ad redirect Back-recovery\n* Fewer Misclick Redirects: Tightened letterbox corner margins and deferred unverified heuristic corner glyphs on active ads\n* Stricter Ad Verification: verifyAdDismissed no longer treats null transition frames or unchanged vision-only screens as successful skips\n* Pattern Cache Guard: Rejects degenerate near-white/near-black letterbox signatures (e.g. 0xFFFFFFFF) from cross-matching unrelated ads",
+    "versionCode":  55,
+    "versionName":  "1.0.54",
+    "tagName":  "v1.0.54",
+    "releaseTitle":  "AdSkip Pro v1.0.54 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
+    "releaseNotes":  "* Stop Fake Video-Motion Skips: verifyAdDismissed now checks static header/footer chrome change instead of moving center video pixels on vision-only ads\n* Clean Pattern Cache \u0026 Learning: Rejects and purges degenerate dark/white letterbox signatures (e.g. #1024), heuristic glyph guesses, and bottom CTA arrows (\u0027\u003e\u0027, \u0027xn\u0027, \u0027xo\u0027)\n* Fixed Corner Glyph Tagging: detectCornerIconGlyph now properly uses ON_DEVICE_GLYPH / ON_DEVICE_GLYPH_LETTERBOX so it no longer bypasses deferral or safety-gate guards on Facebook/Play headers\n* Inter-Ad Countdown Protection: Strictly suppresses clicks on \u0027Unlock N Episodes with M more ads\u0027 countdown modals across Vision, Service, and Watchdog and resets stale dwell timers\n* Letterbox Creative Guard: Skips chevron-pill scanning inside letterboxed creatives (avoids \u0027Google Search\u0027 title false positives) and blocks right-arrow CTAs in the lower screen",
     "apkDownloadUrl":  "https://raw.githubusercontent.com/TusharTyagi-63/AdSkipper-App/main/AdSkipper-latest.apk",
     "apkFileName":  "AdSkipper-latest.apk",
-    "apkSizeBytes":  47969899,
-    "sha256":  "2DA5402CBA3C5C9CA1C7406CE88B4327E0D24C6FDBCB5AB34E7457128572F5F9",
-    "publishedAt":  "2026-12-23T06:17:26Z"
+    "apkSizeBytes":  47969890,
+    "sha256":  "D4D383547D8E37F2194E0B5D48EDAE4C8EA0656EF5A3A45E5250BBC1A54AC53C",
+    "publishedAt":  "2026-12-24T09:44:19Z"
 }

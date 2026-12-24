@@ -2,7 +2,7 @@
 
 > High-reliability accessibility automation engine for PocketFM with human-like anti-detection, Google Play sheet dismissal, continuous episode progression, and in-app updates.
 
-[![Release](https://img.shields.io/badge/Release-v1.0.53-purple?style=for-the-badge&logo=android)](version.json)
+[![Release](https://img.shields.io/badge/Release-v1.0.54-purple?style=for-the-badge&logo=android)](version.json)
 [![APK Size](https://img.shields.io/badge/APK%20Size-45.75%20MB-blue?style=for-the-badge)](AdSkipper-latest.apk)
 [![Source Code](https://img.shields.io/badge/Source-AdSkipper-green?style=for-the-badge)](https://github.com/TusharTyagi-63/AdSkipper)
 
@@ -12,8 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Release Highlights |
 |---|---|---|---|---|
-| **[AdSkipper-latest.apk](AdSkipper-latest.apk)** | `v1.0.53 (Latest)` | 45.75 MB | `2DA5402CBA3C5C9CA1C7406CE88B4327E0D24C6FDBCB5AB34E7457128572F5F9` | Continuous unlock, Google Play sheet dismiss, anti-detection engine, in-app updater |
-| **[AdSkipper-v1.0.53.apk](AdSkipper-v1.0.53.apk)** | `v1.0.53` | 45.75 MB | `2DA5402CBA3C5C9CA1C7406CE88B4327E0D24C6FDBCB5AB34E7457128572F5F9` | Direct milestone build |
+| **[AdSkipper-latest.apk](AdSkipper-latest.apk)** | `v1.0.54 (Latest)` | 45.75 MB | `D4D383547D8E37F2194E0B5D48EDAE4C8EA0656EF5A3A45E5250BBC1A54AC53C` | Continuous unlock, Google Play sheet dismiss, anti-detection engine, in-app updater |
+| **[AdSkipper-v1.0.54.apk](AdSkipper-v1.0.54.apk)** | `v1.0.54` | 45.75 MB | `D4D383547D8E37F2194E0B5D48EDAE4C8EA0656EF5A3A45E5250BBC1A54AC53C` | Direct milestone build |
 
 ---
 
