@@ -1,12 +1,12 @@
 ﻿{
-    "versionCode":  56,
-    "versionName":  "1.0.55",
-    "tagName":  "v1.0.55",
-    "releaseTitle":  "AdSkip Pro v1.0.55 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
-    "releaseNotes":  "* Wireless Diagnostics (Home Wi-Fi): Added one-click \u0027Send Logs to PC\u0027 card in Settings (only) with UDP auto-discovery and direct TCP socket streaming\n* Persistent Agent Logging: Added DiagnosticLogger (5,000-line ring buffer + rotating agent.log) wired across service, vision agent, watchdog, learning engine, and crash handler\n* Complete Diagnostic Bundle: DiagnosticBundleBuilder packages logs, own-PID logcat, crash_log.txt, WAL-checkpointed audio_access.db, metadata.json, and latest 20 stuck_ads (25 MB cap, zero secrets)\n* Companion PC Receiver: Added zero-dependency scripts/receive_logs.py and receive_logs.bat with 6-digit pairing PIN auth, zip-slip protection, and auto-extraction into logs_inbox/latest/",
+    "versionCode":  57,
+    "versionName":  "1.0.56",
+    "tagName":  "v1.0.56",
+    "releaseTitle":  "AdSkip Pro v1.0.56 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
+    "releaseNotes":  "* Duplicate log protection on both phone and PC receiver\n* Computes stable SHA-256 bundle hash (ignores volatile timestamps/logcat noise)\n* Shows warning banner in Settings when logs were already sent\n* PC receiver tracks received hashes and prevents port collisions on Windows",
     "apkDownloadUrl":  "https://raw.githubusercontent.com/TusharTyagi-63/AdSkipper-App/main/AdSkipper-latest.apk",
     "apkFileName":  "AdSkipper-latest.apk",
-    "apkSizeBytes":  48420845,
-    "sha256":  "724CD8507CAB9F46EBB7AB3D6A14B39ACBD4C5DC83E80DB0440EA66793227B82",
-    "publishedAt":  "2026-12-28T10:36:55Z"
+    "apkSizeBytes":  48437238,
+    "sha256":  "CE91DE13F71A1DC3A954724377E64ABB344D0313B8799A7FEBA20953942DBF62",
+    "publishedAt":  "2026-12-28T11:10:38Z"
 }
