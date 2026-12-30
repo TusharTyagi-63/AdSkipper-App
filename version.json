@@ -1,12 +1,12 @@
-﻿{
-    "versionCode":  58,
-    "versionName":  "1.0.57",
-    "tagName":  "v1.0.57",
-    "releaseTitle":  "AdSkip Pro v1.0.57 - Intelligent Ad Skipping \u0026 Autonomous Episode Unlocking",
-    "releaseNotes":  "* Immediately taps verified top-right white outlined X close buttons on Google Gemini and letterboxed ads (no longer deferred 5s/18s)\n* New multi-scale symmetric diagonal X verifier (ON_DEVICE_VERIFIED_CROSS*) validated on real Gemini screenshots\n* Scans slightly above letterbox seam and handles X buttons near screen edge (cy \u003e= 6)\n* Watchdog now cycles Top-Left and Top-Right rescue corners instead of repeating Top-Left endlessly\n* Prevents adjacent AdChoices (i) badges from suppressing real top-right X buttons",
-    "apkDownloadUrl":  "https://raw.githubusercontent.com/TusharTyagi-63/AdSkipper-App/main/AdSkipper-latest.apk",
-    "apkFileName":  "AdSkipper-latest.apk",
-    "apkSizeBytes":  48437237,
-    "sha256":  "9A09C84DED8920FDE6589C022F869DC26D3811F04B2B02CC50116C72CD3C3183",
-    "publishedAt":  "2026-12-29T12:49:48Z"
+{
+  "versionCode": 59,
+  "versionName": "1.0.58",
+  "tagName": "v1.0.58",
+  "releaseTitle": "AdSkip Pro v1.0.58 - Intelligent Ad Skipping & Autonomous Episode Unlocking",
+  "releaseNotes": "* Automated CI/CD release build for AdSkip Pro v1.0.58",
+  "apkDownloadUrl": "https://raw.githubusercontent.com/TusharTyagi-63/AdSkipper-App/main/AdSkipper-latest.apk",
+  "apkFileName": "AdSkipper-latest.apk",
+  "apkSizeBytes": 48437245,
+  "sha256": "CB37DC5FD5FBFD781CAE37255D953D4ED6FC9175873C497D0D3737031A161F7A",
+  "publishedAt": "2026-12-30T10:05:16Z"
 }

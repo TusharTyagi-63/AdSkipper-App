@@ -1,8 +1,8 @@
-﻿# AdSkip Pro - Autonomous Episode Unlocking & Intelligent Ad Skipper
+# AdSkip Pro - Autonomous Episode Unlocking & Intelligent Ad Skipper
 
 > High-reliability accessibility automation engine for PocketFM with human-like anti-detection, Google Play sheet dismissal, continuous episode progression, and in-app updates.
 
-[![Release](https://img.shields.io/badge/Release-v1.0.57-purple?style=for-the-badge&logo=android)](version.json)
+[![Release](https://img.shields.io/badge/Release-v1.0.58-purple?style=for-the-badge&logo=android)](version.json)
 [![APK Size](https://img.shields.io/badge/APK%20Size-46.19%20MB-blue?style=for-the-badge)](AdSkipper-latest.apk)
 [![Source Code](https://img.shields.io/badge/Source-AdSkipper-green?style=for-the-badge)](https://github.com/TusharTyagi-63/AdSkipper)
 
@@ -12,8 +12,8 @@
 
 | File | Version | Size | Checksum (SHA-256) | Release Highlights |
 |---|---|---|---|---|
-| **[AdSkipper-latest.apk](AdSkipper-latest.apk)** | `v1.0.57 (Latest)` | 46.19 MB | `9A09C84DED8920FDE6589C022F869DC26D3811F04B2B02CC50116C72CD3C3183` | Continuous unlock, Google Play sheet dismiss, anti-detection engine, in-app updater |
-| **[AdSkipper-v1.0.57.apk](AdSkipper-v1.0.57.apk)** | `v1.0.57` | 46.19 MB | `9A09C84DED8920FDE6589C022F869DC26D3811F04B2B02CC50116C72CD3C3183` | Direct milestone build |
+| **[AdSkipper-latest.apk](AdSkipper-latest.apk)** | `v1.0.58 (Latest)` | 46.19 MB | `CB37DC5FD5FBFD781CAE37255D953D4ED6FC9175873C497D0D3737031A161F7A` | Continuous unlock, Google Play sheet dismiss, anti-detection engine, in-app updater |
+| **[AdSkipper-v1.0.58.apk](AdSkipper-v1.0.58.apk)** | `v1.0.58` | 46.19 MB | `CB37DC5FD5FBFD781CAE37255D953D4ED6FC9175873C497D0D3737031A161F7A` | Direct milestone build |
 
 ---
 
